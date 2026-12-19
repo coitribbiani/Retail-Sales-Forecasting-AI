@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Sanal ortamlar
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Veri setleri (büyük ham dosyalar)
+train.csv
+store.csv
+
+# IDE ve işletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
